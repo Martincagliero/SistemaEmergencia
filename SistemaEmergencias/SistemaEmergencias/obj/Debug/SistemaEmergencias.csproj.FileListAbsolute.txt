@@ -1,0 +1,6 @@
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\SistemaEmergencias\bin\Debug\SistemaEmergencias.dll
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\SistemaEmergencias\bin\Debug\SistemaEmergencias.pdb
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\SistemaEmergencias\obj\Debug\SistemaEmergencias.csproj.AssemblyReference.cache
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\SistemaEmergencias\obj\Debug\SistemaEmergencias.csproj.CoreCompileInputs.cache
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\SistemaEmergencias\obj\Debug\SistemaEmergencias.dll
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\SistemaEmergencias\obj\Debug\SistemaEmergencias.pdb

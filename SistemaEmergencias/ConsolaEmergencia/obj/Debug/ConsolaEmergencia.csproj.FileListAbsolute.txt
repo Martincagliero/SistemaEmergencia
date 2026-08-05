@@ -1,0 +1,10 @@
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\obj\Debug\ConsolaEmergencia.csproj.AssemblyReference.cache
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\obj\Debug\ConsolaEmergencia.csproj.CoreCompileInputs.cache
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\bin\Debug\ConsolaEmergencia.exe.config
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\bin\Debug\ConsolaEmergencia.exe
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\bin\Debug\ConsolaEmergencia.pdb
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\bin\Debug\SistemaEmergencias.dll
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\bin\Debug\SistemaEmergencias.pdb
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\obj\Debug\ConsolaE.78DC0A98.Up2Date
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\obj\Debug\ConsolaEmergencia.exe
+C:\Users\Marti\OneDrive\Documentos\C#\SistemaEmergencias\SistemaEmergencias\ConsolaEmergencia\obj\Debug\ConsolaEmergencia.pdb
